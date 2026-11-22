@@ -59,12 +59,12 @@ Application mobile de restaurant franco-ivoirien, développée avec **Swift et S
 
 ### 🍪 Cookies C.Oworking
 
-Site e-commerce de cookies artisanaux.
+Site e-commerce de cookies artisanaux, développé avec **HTML5 et CSS3**.
 
-- Catalogue de cookies
-- Panier interactif
-- Design fuchsia et vert
-- Compatible ordinateur et téléphone
+- 🍪 Catalogue de cookies
+- 🛒 Panier interactif
+- 🎨 Design fuchsia et vert
+- 📱 Site responsive (ordinateur et téléphone)
 
 ### 💼 Mon Portfolio
 
@@ -78,17 +78,35 @@ Mon site personnel pour présenter :
 
 ## 💻 Mes compétences techniques
 
+### 🌐Langages et bases de données
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=php&logoColor=black)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![BDD](https://img.shields.io/badge/BDD-FA7343?style=for-the-badge&logo=bdd&logoColor=white)
+
+### 🧩 Frameworks et CMS
+![Bootstrap](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=bootstrap&logoColor=white)
+![WordPress](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=wordpress&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=swiftui&logoColor=white)
+
+### 🎨 Design et création graphique
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=canva&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=adobleillstrator&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Adobe XD](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=adobexd&logoColor=white)
+
+### 🛠️ Outils de développement
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=vscode&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Shell](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=shell&logoColor=white)
+![Bash](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=bash&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ## 📚 Mes apprentissages à Holberton
 
