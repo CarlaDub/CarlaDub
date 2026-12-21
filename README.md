@@ -99,12 +99,44 @@ cloud computing et cybersécurité.
 
 ## 📱 Mes projets personnels
 
-### 🇨🇮 🇫🇷 CoF-Ivoire
 
-Application web et mobile pour un restaurant
-franco-ivoirien.
+### 🇨🇮 🇫🇷 Co-Ivoire – Cuisine Métissée
 
-Technologies : React, React Native, Expo et Supabase.
+Projet de restaurant franco-ivoirien associant
+développement web, mobile et accessibilité numérique.
+
+#### 🍎 Version Apple – iOS
+
+Application mobile native pour iPhone.
+
+![Apple](https://img.shields.io/badge/Apple-000000?style=for-the-badge&logo=apple&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
+
+Fonctionnalités et interfaces :
+
+- Page d'accueil
+- Présentation du menu
+- Inscription et connexion
+- Parcours de commande
+- Interface de paiement
+- Navigation entre les écrans
+- Accessibilité numérique
+
+🚧 Projet en cours de développement.
+
+[Voir le projet iOS sur GitHub](https://github.com/CarlaDub/Co-Ivoire)
+
+#### 🌐 Version Web et Mobile – CoF-Ivoire
+
+Application multiplateforme en cours de développement.
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 Fonctionnalités développées ou en cours de développement :
 
@@ -114,10 +146,9 @@ Fonctionnalités développées ou en cours de développement :
 - Gestion des comptes utilisateurs
 - Tableau de bord administrateur
 - Notifications
-- Actualisation des réservations en temps réel
+- Réservations en temps réel
 
-[Voir le projet Co-Ivoire](https://github.com/CarlaDub/Co-Ivoire)
-
+🚧 Projet en cours de développement.
 
 ### 🎨 Craftea – Application iOS
 
