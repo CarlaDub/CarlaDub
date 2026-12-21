@@ -150,6 +150,8 @@ Fonctionnalités développées ou en cours de développement :
 
 🚧 Projet en cours de développement.
 
+[Voir le projet CoF-Ivoire sur GitHub](https://github.com/CarlaDub/CoF-Ivoire-App)
+
 ### 🎨 Craftea – Application iOS
 
 Application mobile dédiée aux loisirs créatifs,
